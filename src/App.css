@@ -18,3 +18,26 @@ body {
   padding: 0;
   overflow-x: hidden;
 }
+.card-ia {
+  background: #2a2a2a;
+  padding: 2rem;
+  border-radius: 15px;
+  border: 1px solid #646cff;
+  margin-top: 20px;
+}
+
+button {
+  background-color: #646cff;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: transform 0.2s;
+}
+
+button:hover {
+  transform: scale(1.05);
+  background-color: #535bf2;
+}
